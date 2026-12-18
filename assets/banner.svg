@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1e" />
+      <stop offset="50%" stop-color="#111a33" />
+      <stop offset="100%" stop-color="#0b132b" />
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.55" />
+    </pattern>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Ambient Orbs (Background) -->
+  <circle cx="220" cy="90" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;270;220" dur="9s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="90;120;90" dur="9s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="230" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="11s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="230;190;230" dur="11s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Telemetry / Dispute Flow Line (Bottom Background) -->
+  <path d="M 40 275 Q 200 245, 360 270 T 720 265 T 1160 275" fill="none" stroke="url(#accentGrad)" stroke-width="2" opacity="0.35" stroke-dasharray="8 6">
+    <animate attributeName="stroke-dashoffset" values="0;-56" dur="3s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Animated Pulse Nodes along bottom -->
+  <circle cx="360" cy="270" r="4" fill="#38bdf8" filter="url(#glow)">
+    <animate attributeName="r" values="3;6;3" dur="2.5s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="2.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="720" cy="265" r="4" fill="#c084fc" filter="url(#glow)">
+    <animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Foreground: Title & Subtitle (Always on top, high contrast) -->
+  <g transform="translate(600, 115)" text-anchor="middle">
+    <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome Dispute &amp; Chargeback Management
+    </text>
+    <rect x="-210" y="16" width="420" height="3" rx="1.5" fill="url(#accentGrad)" />
+    <text x="0" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Ecosystem for Fraud Prevention &amp; Representment
+    </text>
+  </g>
+
+  <!-- Foreground: Feature Pills (Positioned cleanly below subtitle) -->
+  <g transform="translate(600, 215)" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+    <g transform="translate(-330, 0)">
+      <rect x="-85" y="-16" width="170" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+      <text x="0" y="5" fill="#e0f2fe">⚡ Pre-Dispute Alerts</text>
+    </g>
+    <g transform="translate(-110, 0)">
+      <rect x="-85" y="-16" width="170" height="32" rx="16" fill="#1e293b" stroke="#818cf8" stroke-width="1" />
+      <text x="0" y="5" fill="#e0e7ff">🛡️ Fraud Scoring</text>
+    </g>
+    <g transform="translate(110, 0)">
+      <rect x="-85" y="-16" width="170" height="32" rx="16" fill="#1e293b" stroke="#a855f7" stroke-width="1" />
+      <text x="0" y="5" fill="#f3e8ff">📄 Evidence Packets</text>
+    </g>
+    <g transform="translate(330, 0)">
+      <rect x="-85" y="-16" width="170" height="32" rx="16" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+      <text x="0" y="5" fill="#d1fae5">🔄 Auto-Representment</text>
+    </g>
+  </g>
+</svg>
