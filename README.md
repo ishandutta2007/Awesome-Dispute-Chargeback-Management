@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Stripe Disputes & Stripe Radar](https://stripe.com)**  
-
-  Integrated chargeback management and machine-learning fraud prevention suite offering automated representment workflows, API/webhook dispute handling, and Smart Dispute evidence submission.
-
-
-
-- **[Chargeflow](https://chargeflow.io)**  
-
-  Automated chargeback management and dispute recovery SaaS leveraging AI to pull order, shipping, and customer metadata and submit high-win-rate representment packets on autopilot.
-
-
-
-- **[Chargebacks911](https://chargebacks911.com)**  
-
-  Enterprise chargeback remediation and prevention platform combining tactical representment, root-cause source-code analytics, and issuer alert integrations to reduce dispute ratios.
-
-
-
-- **[Midigator (by Equifax)](https://midigator.com)**  
-
-  Real-time chargeback prevention, analytics, and automated representment platform connecting merchants directly to card network alerts and acquiring bank reporting.
-
-
-
-- **[Ethoca (by Mastercard)](https://ethoca.com)**  
-
-  Collaborative merchant-issuer network delivering real-time Ethoca Alerts and Consumer Clarity transaction details so merchants can refund disputed orders before formal chargebacks are filed.
-
-
-
-- **[Verifi (by Visa - CDRN & RDR)](https://verifi.com)**  
-
-  Visa-owned dispute resolution network offering Rapid Dispute Resolution (RDR) automated pre-dispute rules and Cardholder Dispute Resolution Network (CDRN) alerts.
-
-
-
-- **[Riskified (Dispute Resolve & Chargeback Guarantee)](https://riskified.com)**  
-
-  AI-driven e-commerce fraud and chargeback protection platform offering automated representment alongside liability-shift chargeback guarantees on approved orders.
-
-
-
-- **[Justt](https://justt.ai)**  
-
-  Tailored, machine-learning-powered chargeback mitigation platform that enriches merchant transaction data with external intelligence to build dynamic, processor-specific dispute responses.
-
-
-
-- **[Chargehound (by PayPal)](https://chargehound.com)**  
-
-  Automated chargeback representment API and workflow platform enabling high-volume digital merchants to generate and submit custom dispute evidence programmatically.
-
-
-
-- **[Kount (an Equifax Company)](https://kount.com)**  
-
-  AI-powered identity trust, fraud prevention, and chargeback protection suite utilizing behavioral biometrics, device fingerprinting, and pre-authorization risk scoring.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Verifi (by Visa - CDRN & RDR)](https://verifi.com)** | Visa-owned dispute resolution network offering Rapid Dispute Resolution (RDR) automated pre-dispute rules and Cardholder Dispute Resolution Network (CDRN) alerts. | $15–$16/alert (RDR); $15–$25/alert (CDRN) | No direct free tier; third-party aggregators may offer 5–10 free trial alerts or demo environments | ~$40.0B annual revenue (Visa, FY2025) |
+| **[Chargehound (by PayPal)](https://chargehound.com)** | Automated chargeback representment API and workflow platform enabling high-volume digital merchants to generate and submit custom dispute evidence programmatically. | Performance-based % of won disputes; $1,000/month minimum commitment | No free trial; free account creation/template mapping only (active use requires $1,000/mo minimum) | ~$33.2B annual revenue (PayPal, FY2025) |
+| **[Ethoca (by Mastercard)](https://ethoca.com)** | Collaborative merchant-issuer network delivering real-time Ethoca Alerts and Consumer Clarity transaction details so merchants can refund disputed orders before formal chargebacks are filed. | $25–$40 per alert (pay-per-alert) | No public free trial or free tier; reseller/partner demos & custom pilots only | ~$32.8B annual revenue (Mastercard, FY2025) |
+| **[Stripe Disputes & Stripe Radar](https://stripe.com)** | Integrated chargeback management and machine-learning fraud prevention suite offering automated representment workflows, API/webhook dispute handling, and Smart Dispute evidence submission. | Radar Lite: $0; Pay-as-you-go: $0.05/screened tx; Monthly plans from $10/mo (Radar Standard, includes 200 screened tx) | Radar Lite is free forever on standard Stripe accounts (basic AI fraud protection, card-testing prevention, fraud alerts); no standalone free trial for paid tiers | ~$6.8B annual revenue (2025 est.) / $159B valuation (Feb 2026) |
+| **[Kount (an Equifax Company)](https://kount.com)** | AI-powered identity trust, fraud prevention, and chargeback protection suite utilizing behavioral biometrics, device fingerprinting, and pre-authorization risk scoring. | $0.07–$0.12/tx (+ ~$25/mo base for e-commerce plugins); Enterprise plans start around $1,000/month | No free tier or free trial; custom demo & proof-of-concept consultation only | ~$6.08B annual revenue (Equifax, FY2025) |
+| **[Midigator (by Equifax)](https://midigator.com)** | Real-time chargeback prevention, analytics, and automated representment platform connecting merchants directly to card network alerts and acquiring bank reporting. | Custom enterprise quote (volume-based; no published flat-rate starting tier) | No free tier or free trial; custom sales demo only | ~$6.08B annual revenue (Equifax, FY2025) |
+| **[Riskified (Dispute Resolve & Chargeback Guarantee)](https://riskified.com)** | AI-driven e-commerce fraud and chargeback protection platform offering automated representment alongside liability-shift chargeback guarantees on approved orders. | Custom % of GMV / fee-per-transaction tied to chargeback guarantee (no published flat-rate tier) | No free tier or free trial; custom demo & historical ROI analysis only | ~$401M TTM revenue (~$1.3B–$1.4B market cap) |
+| **[Chargebacks911](https://chargebacks911.com)** | Enterprise chargeback remediation and prevention platform combining tactical representment, root-cause source-code analytics, and issuer alert integrations to reduce dispute ratios. | Modular features from ~$200/mo; full enterprise contracts typically start at $1,000+/month (2-year minimum) | No free tier or free trial; free demo & customized ROI/risk analysis only | ~$24M–$59M est. annual revenue (privately held) |
+| **[Justt](https://justt.ai)** | Tailored, machine-learning-powered chargeback mitigation platform that enriches merchant transaction data with external intelligence to build dynamic, processor-specific dispute responses. | Performance-based ~20%–25% of recovered dispute revenue ($0 upfront software fee) | No traditional free trial; risk-free performance model ($0 upfront, pay only on won disputes) | ~$32M annual revenue (~$170M valuation) |
+| **[Chargeflow](https://chargeflow.io)** | Automated chargeback management and dispute recovery SaaS leveraging AI to pull order, shipping, and customer metadata and submit high-win-rate representment packets on autopilot. | Automation: 25% success fee on recovered chargebacks ($0 upfront); Alerts: $29/alert; Prevent: $0.10/tx | Insights dashboard is free forever ($0); Prevent includes first 1,000 scanned tx free for new accounts | ~$10M–$21.6M est. ARR (~$100M valuation) |
 
 
 
